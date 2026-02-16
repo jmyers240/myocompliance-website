@@ -1,0 +1,16 @@
+After creating your GitHub repository, run these commands:
+
+cd /Users/Jacobmyers11/Desktop/myocompliance-website
+git branch -M main
+git remote add origin https://github.com/YOUR_USERNAME/myocompliance-website.git
+git push -u origin main
+
+Then enable GitHub Pages:
+1. Go to repository Settings → Pages
+2. Source: Deploy from branch
+3. Branch: main / (root)
+4. Save
+
+Your website will be at: https://YOUR_USERNAME.github.io/myocompliance-website/
+
+The app-ads.txt will be at: https://YOUR_USERNAME.github.io/myocompliance-website/app-ads.txt
